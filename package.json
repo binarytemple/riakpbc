@@ -5,7 +5,7 @@
   "main": "index.js",
   "dependencies": {
     "generic-pool": "2.x.x",
-    "joi": "4.x.x",
+    "joi": "18.x.x",
     "protobuf.js": "1.x.x",
     "riakproto": "2.x.x"
   },
